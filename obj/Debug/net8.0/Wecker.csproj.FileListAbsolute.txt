@@ -1,0 +1,14 @@
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.AssemblyInfoInputs.cache
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.AssemblyInfo.cs
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.csproj.CoreCompileInputs.cache
+C:\Users\milutz\source\repos\SEGL\Wecker\bin\Debug\net8.0\Wecker.exe
+C:\Users\milutz\source\repos\SEGL\Wecker\bin\Debug\net8.0\Wecker.deps.json
+C:\Users\milutz\source\repos\SEGL\Wecker\bin\Debug\net8.0\Wecker.runtimeconfig.json
+C:\Users\milutz\source\repos\SEGL\Wecker\bin\Debug\net8.0\Wecker.dll
+C:\Users\milutz\source\repos\SEGL\Wecker\bin\Debug\net8.0\Wecker.pdb
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.dll
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\refint\Wecker.dll
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.pdb
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\Wecker.genruntimeconfig.cache
+C:\Users\milutz\source\repos\SEGL\Wecker\obj\Debug\net8.0\ref\Wecker.dll
